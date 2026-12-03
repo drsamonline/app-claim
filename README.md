@@ -1,5 +1,11 @@
 # Claim
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-claim — Forge app — offline, single-file, no account, no telemetry." width="100%">
+</p>
+<!-- visual:end -->
+
 Where a claim came from, and how it travelled. **It does not say whether the claim is true.**
 
 > This shows where a claim came from and how it travelled. It does not say whether it is true, and it
