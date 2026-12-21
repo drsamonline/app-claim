@@ -87,6 +87,12 @@ node tests/ui-tests.js        # the page in jsdom — 27 assertions (needs the d
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+112 passed, 0 failed
+```
+
 Mutation-tested six ways on 25/11/2026. **Two survived the first run** and both taught me something:
 one was an equivalent mutation (counting origins instead of distinct origins gives the same answer
 for that fixture), and one was a **real hole** — my quote assertion used `indexOf(f.quote) >= 0`,
